@@ -1,0 +1,15 @@
+{
+  "background": "#111313",
+  "secondary": "#191b1b",
+  "primary": "#111313",
+  "paper": "#f3eee4",
+  "accent": "#d9fa51",
+  "text": "#f5f0e8",
+  "muted": "#ceccc4",
+  "border": "#686960",
+  "headingFont": "Commissioner, system-ui, sans-serif",
+  "bodyFont": "Commissioner, system-ui, sans-serif",
+  "arabicFont": "Readex Pro, system-ui, sans-serif",
+  "contentWidth": "83rem",
+  "gutter": "clamp(1rem, 4vw, 4rem)"
+}
